@@ -38,11 +38,11 @@ def build_model_pipeline(model_name: str, random_state: int = 42) -> Pipeline:
         estimator = Ridge(alpha=1.0)
     elif name == "random_forest":
         estimator = RandomForestRegressor(
-            n_estimators=200,
-            max_depth=20,
-            min_samples_leaf=2,
+            n_estimators=60,
+            max_depth=12,
+            min_samples_leaf=3,
             random_state=random_state,
-            n_jobs=-1,
+            n_jobs=1,
         )
     elif name == "hist_gb":
         estimator = HistGradientBoostingRegressor(
