@@ -1,0 +1,3 @@
+FROM astrocrpublic.azurecr.io/runtime:3.4-1
+
+ENV OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 MKL_NUM_THREADS=2

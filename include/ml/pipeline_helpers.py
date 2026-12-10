@@ -156,15 +156,15 @@ def promote_best_challenger(
     archive_dir = Path(archive_root) / f"v{old_version}"
     archive_dir.mkdir(parents=True, exist_ok=True)
     if champ_model.exists():
-        shutil.copy2(champ_model, archive_dir / "model.joblib")
+        shutil.copyfile(champ_model, archive_dir / "model.joblib")
     if champ_metrics.exists():
-        shutil.copy2(champ_metrics, archive_dir / "metrics.json")
+        shutil.copyfile(champ_metrics, archive_dir / "metrics.json")
 
     best = decision["best_candidate"]
     new_version = _bump_major_version(old_version)
 
     champ_dir.mkdir(parents=True, exist_ok=True)
-    shutil.copy2(best["model_path"], champ_model)
+    shutil.copyfile(best["model_path"], champ_model)
 
     new_metadata: Dict[str, Any] = {
         "model_version": new_version,
@@ -251,7 +251,7 @@ def save_batch_predictions_file(
     """Copy scored batch predictions to artifacts/predictions/batch_<run_id>.csv."""
     dest = Path(dest_path)
     dest.parent.mkdir(parents=True, exist_ok=True)
-    shutil.copy2(scored_path, dest)
+    shutil.copyfile(scored_path, dest)
     return str(dest)
 
 

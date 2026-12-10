@@ -1,5 +1,7 @@
 # Milestone 1: Airflow DAGs & Failure/Retry Recovery Demo
 
+Start the Airflow stack and generate champion artifacts using the [setup instructions](../README.md). Verify each manual run in the Airflow UI by its run ID.
+
 ## 1. Verify Zero DAG Import Errors
 ```powershell
 astro dev run dags list-import-errors

@@ -7,3 +7,14 @@ logs/
 airflow.db
 airflow.cfg
 .astro/standalone/
+.astro/
+.venv-local/
+data/
+artifacts/*
+!artifacts/champion/
+artifacts/champion/*
+!artifacts/champion/model.joblib
+!artifacts/champion/metrics.json
+mlops_a03_starter/
+__MACOSX/
+**/__pycache__/
