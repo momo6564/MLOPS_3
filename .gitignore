@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.cer
+
+# Data & Model Artifacts (never commit CSVs or binaries)
+data/*.csv
+data/*.parquet
+artifacts/*
+!artifacts/.gitkeep
+*.joblib
+*.pkl
+*.tar.gz
+*.jsonl
+
+# Airflow / Astro local state
+.astro/
+logs/
+airflow.db
+
+# OS / IDE / Starter archive artifacts
+.DS_Store
+Thumbs.db
+__MACOSX/
+mlops_a03_starter/
